@@ -12,6 +12,12 @@ Public, Apache-2.0 Sender and Receiver applications for Windows, macOS, Linux, A
 | Android | [sender-android](https://github.com/indipranisha/GhostKeys/tree/sender-android) | [receiver-android](https://github.com/indipranisha/GhostKeys/tree/receiver-android) |
 | iOS | [sender-ios](https://github.com/indipranisha/GhostKeys/tree/sender-ios) | [receiver-ios](https://github.com/indipranisha/GhostKeys/tree/receiver-ios) |
 
+## Demo
+
+![GhostKeys animated demonstration](https://raw.githubusercontent.com/wiki/indipranisha/GhostKeys/images/GhostKeys-Demo.gif)
+
+*14-second illustrated workflow showing paste, connect, arm and live typing. This is an animation, not a live screen recording.*
+
 ## Install by platform and role
 
 - [Linux Sender](Installation-Linux-Sender) · [Linux Receiver](Installation-Linux-Receiver)
