@@ -1,0 +1,29 @@
+# Install GhostKeys Receiver on macOS
+
+Version **2.4.0** · branch `receiver-macos` · [release downloads](https://github.com/indipranisha/GhostKeys/releases/tag/v2.4.0)
+
+## Requirements
+
+macOS with Git and Python 3.11+ including Tk/venv. The installer can use an existing Homebrew Python/Tk; install Homebrew or a Python/Tk distribution if missing. Internet access is required for desktop dependencies. Run as your ordinary desktop user.
+
+## Click installation
+
+Download `GhostKeys-2.4.0-receiver-macos-online-setup.pkg` from the [release](https://github.com/indipranisha/GhostKeys/releases/tag/v2.4.0), verify its checksum and open it. Open **GhostKeys Receiver Setup** in Applications to run the online installer. Alternatively extract the `receiver-macos` setup ZIP and open **Install GhostKeys Receiver.command**. These online setup packages are unsigned; review macOS’s approval prompt for this known download. Do not disable Gatekeeper globally.
+
+## Terminal installation
+
+```sh
+git clone --branch receiver-macos --single-branch --depth 1 https://github.com/indipranisha/GhostKeys.git ghostkeys-receiver-macos
+cd ghostkeys-receiver-macos
+./install.sh
+```
+
+Open **GhostKeys Receiver** in Applications or its Desktop alias. If `/Applications` is not writable, the installer uses your Applications folder. Keep the installed Python/source paths stable for updates and permission identity.
+
+## Permissions and first run
+
+Enable System Settings → General → Sharing → Remote Login for the intended account. Grant Accessibility to the receiver’s actual Python/GUI runtime under Privacy & Security → Accessibility, then restart Receiver. Keep that runtime path stable. Allow local network access if prompted; do not expose its loopback Receiver Port publicly.
+
+## Upgrade and recovery
+
+Back up settings and verify checksums before installing. In-place official updates preserve application identity and credentials. Do not uninstall to fix ordinary network errors. Public GitHub downloads require no token. Keep SSH/private signing keys outside the repository. If an old desktop updater refuses local edits, run the fresh role click installer once; it uses a new source cache and preserves your edited checkout. See [known issues](https://github.com/indipranisha/GhostKeys/blob/receiver-macos/KNOWN_ISSUES.md).

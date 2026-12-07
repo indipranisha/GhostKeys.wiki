@@ -1,0 +1,29 @@
+# Install GhostKeys Sender on macOS
+
+Version **2.4.0** · branch `sender-macos` · [release downloads](https://github.com/indipranisha/GhostKeys/releases/tag/v2.4.0)
+
+## Requirements
+
+macOS with Git and Python 3.11+ including Tk/venv. The installer can use an existing Homebrew Python/Tk; install Homebrew or a Python/Tk distribution if missing. Internet access is required for desktop dependencies. Run as your ordinary desktop user.
+
+## Click installation
+
+Download `GhostKeys-2.4.0-sender-macos-online-setup.pkg` from the [release](https://github.com/indipranisha/GhostKeys/releases/tag/v2.4.0), verify its checksum and open it. Open **GhostKeys Sender Setup** in Applications to run the online installer. Alternatively extract the `sender-macos` setup ZIP and open **Install GhostKeys Sender.command**. These online setup packages are unsigned; review macOS’s approval prompt for this known download. Do not disable Gatekeeper globally.
+
+## Terminal installation
+
+```sh
+git clone --branch sender-macos --single-branch --depth 1 https://github.com/indipranisha/GhostKeys.git ghostkeys-sender-macos
+cd ghostkeys-sender-macos
+./install.sh
+```
+
+Open **GhostKeys Sender** in Applications or its Desktop alias. If `/Applications` is not writable, the installer uses your Applications folder. Keep the installed Python/source paths stable for updates and permission identity.
+
+## Permissions and first run
+
+Allow ordinary network access. Sender does not need Accessibility input permission. Verify the remote SSH host key before entering/using destination credentials; remembered secrets use Keychain.
+
+## Upgrade and recovery
+
+Back up settings and verify checksums before installing. In-place official updates preserve application identity and credentials. Do not uninstall to fix ordinary network errors. Public GitHub downloads require no token. Keep SSH/private signing keys outside the repository. If an old desktop updater refuses local edits, run the fresh role click installer once; it uses a new source cache and preserves your edited checkout. See [known issues](https://github.com/indipranisha/GhostKeys/blob/sender-macos/KNOWN_ISSUES.md).

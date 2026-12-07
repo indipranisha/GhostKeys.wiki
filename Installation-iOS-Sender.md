@@ -1,0 +1,34 @@
+# Install GhostKeys Sender on iOS
+
+Version **2.4.0** · branch `sender-ios` · [release downloads](https://github.com/indipranisha/GhostKeys/releases/tag/v2.4.0)
+
+## Installation choices
+
+Requires iOS 16+ and an Apple-signed build. The [release](https://github.com/indipranisha/GhostKeys/releases/tag/v2.4.0) provides `GhostKeys-2.4.0-sender-ios-development-signed.ipa` for the registered test iPhone, source, and an Apple Silicon simulator ZIP. A simulator app cannot be installed on an iPhone. The development IPA is not general-public App Store/TestFlight distribution.
+
+The published Personal Team profile expires according to the embedded signing profile; see [signed package details](https://github.com/indipranisha/GhostKeys/blob/sender-ios/SIGNED_INSTALL.md). Free Personal Team profiles normally last seven days. Paid development profiles also expire; App Store distribution avoids this development-profile refresh but requires Apple review. GitHub hosting does not extend Apple signing validity.
+
+## Install the registered-device IPA
+
+Download and verify SHA256SUMS.txt, extract the IPA on a Mac with Xcode, connect/unlock the registered iPhone with Developer Mode enabled, then install:
+
+```sh
+xcrun devicectl list devices
+xcrun devicectl device install app --device YOUR_DEVICE_ID "Payload/GhostKeys Sender.app"
+```
+
+Trust your own development identity in Settings → General → VPN & Device Management if iOS requests it. Install over the same app to preserve data. A different iPhone needs its own valid signing/provisioning; an expired profile requires re-signing/installing.
+
+## Build with your Apple Account
+
+Clone `sender-ios`. Open the included Xcode project, select the GhostKeysSender target → Signing & Capabilities → Automatic Signing → your team. Build/Run on your device. XcodeGen can regenerate the project from project.yml; preserve your local signing-team selection. No private signing key is stored in this public repository.
+
+For the simulator, use [simulator installation](https://github.com/indipranisha/GhostKeys/blob/sender-ios/TEST_BUILD_INSTALL.md). iOS does not allow the app to silently replace itself from GitHub or force-quit; About opens the current release and the app switcher closes it.
+
+## Permissions and first run
+
+Allow Local Network for LAN receivers, Camera for QR scanning if supported, and iOS paste access only when deliberately pasting. Enter and verify the complete receiver SSH host public key through a trusted channel. Secrets use This Device Only Keychain; keep the app foreground for sending.
+
+## Upgrade and recovery
+
+Back up settings and verify checksums before installing. In-place official updates preserve application identity and credentials. Do not uninstall to fix ordinary network errors. Public GitHub downloads require no token. Keep SSH/private signing keys outside the repository. If an old desktop updater refuses local edits, run the fresh role click installer once; it uses a new source cache and preserves your edited checkout. See [known issues](https://github.com/indipranisha/GhostKeys/blob/sender-ios/KNOWN_ISSUES.md).
