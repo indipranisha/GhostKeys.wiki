@@ -1,5 +1,7 @@
 # GhostKeys
 
+[Project website](https://ghostkeys.prateekdubey.in/) · [Video library](Video-Library)
+
 **Sent text remotely. Effortlessly!**
 
 Public, Apache-2.0 Sender and Receiver applications for Windows, macOS, Linux, Android and iOS. Current coordinated version: **2.4.0**. Choose the Sender for your text-entry machine and Receiver for the destination.
