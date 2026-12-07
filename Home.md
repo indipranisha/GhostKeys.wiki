@@ -14,7 +14,7 @@ Public, Apache-2.0 Sender and Receiver applications for Windows, macOS, Linux, A
 
 ## Demo
 
-![GhostKeys animated demonstration](https://raw.githubusercontent.com/wiki/indipranisha/GhostKeys/images/GhostKeys-Demo.gif)
+![GhostKeys animated demonstration](https://raw.githubusercontent.com/indipranisha/GhostKeys/sender-linux/docs/media/GhostKeys-Demo.gif)
 
 *14-second illustrated workflow showing paste, connect, arm and live typing. This is an animation, not a live screen recording.*
 
