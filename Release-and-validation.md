@@ -1,7 +1,9 @@
 # Release and validation
 
-Current coordinated version: **2.4.0**, mobile build **2004000**. [Release packages and checksums](https://github.com/indipranisha/GhostKeys/releases/tag/v2.4.0). Source and tests are scoped per role; documentation-only changes may reuse unchanged code tests with the tested and release revisions recorded; see SOURCE_COMMITS.json and CI_VERIFICATION.json attached to the release. Prior 2.3.1 results are historical and reused only where code/dependencies/conditions remain valid.
+Current coordinated release: **2.5.0**. [Release notes and download packages](https://github.com/indipranisha/GhostKeys/releases/tag/v2.5.0).
 
-New checks cover editor/count/rate parity, desktop clipboard/UI controls, Android Receiver telemetry, iOS release discovery, relay protocol/local arming, builds/lint and role installation/document links. Simulator/CI evidence is not a claim of all physical hardware passing. Newly changed 2.4.0 iOS UI requires fresh physical coverage; core prior typing evidence remains documented separately. Desktop online/source packages, signed Android APKs and registered-device iOS development IPAs have different distribution guarantees.
+The release includes SOURCE_COMMITS.json, CI_VERIFICATION.json, LOCAL_VERIFICATION.json, package/signing checks and SHA256SUMS.txt. These distinguish current native CI, local/simulator checks, reused unchanged-code results and older physical-device evidence. Never interpret a simulator build or artifact hash as full physical hardware certification.
 
-[Release workflow](https://github.com/indipranisha/GhostKeys/blob/sender-linux/RELEASE_WORKFLOW.md) · [Latest role test report](https://github.com/indipranisha/GhostKeys/blob/sender-linux/TEST_REPORT.md).
+[Version 2.5.0 changes and limits](Release-2.5.0) · [Installation chooser](Home) · [Troubleshooting](Help-and-error-codes).
+
+Android APKs retain the original production certificate. iOS development-signed IPAs remain registered-device and expiring; publishing does not make them permanent or generally installable. Desktop packages are online/source installers; Mac setup PKGs are unsigned bootstrap packages. Follow the platform-specific guide and verify hashes.

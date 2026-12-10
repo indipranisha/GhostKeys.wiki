@@ -28,3 +28,6 @@
 - [iOS Receiver](Installation-iOS-Receiver)
 
 - [Video library](Video-Library)
+
+- [GhostKeys 2.5.0](Release-2.5.0)
+- [Help and error codes](Help-and-error-codes)
