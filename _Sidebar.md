@@ -29,5 +29,5 @@
 
 - [Video library](Video-Library)
 
-- [GhostKeys 2.5.0](Release-2.5.0)
+- [GhostKeys 2.5.1](Release-2.5.1)
 - [Help and error codes](Help-and-error-codes)

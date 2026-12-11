@@ -5,7 +5,7 @@ Read the code and stop uncertain typing before reconnecting. Never replay unackn
 
 # GhostKeys Help and Knowledgebase
 
-GhostKeys 2.5.0. Consult the release verification record for measured coverage and platform limits.
+GhostKeys 2.5.1. Consult the release verification record for measured coverage and platform limits.
 
 - [Start here](start-here.md)
 - [Connect and pair](connect-and-pair.md)

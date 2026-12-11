@@ -4,7 +4,7 @@
 
 **Sent text remotely. Effortlessly!**
 
-Public, Apache-2.0 Sender and Receiver applications for Windows, macOS, Linux, Android and iOS. Current coordinated version: **2.5.0**. Choose the Sender for your text-entry machine and Receiver for the destination.
+Public, Apache-2.0 Sender and Receiver applications for Windows, macOS, Linux, Android and iOS. Current coordinated version: **2.5.1**. Choose the Sender for your text-entry machine and Receiver for the destination.
 
 | OS | Sender | Receiver |
 |---|---|---|
@@ -32,8 +32,8 @@ Public, Apache-2.0 Sender and Receiver applications for Windows, macOS, Linux, A
 
 [Getting started](Getting-started) · [Feature matrix](Feature-matrix) · [UI/UX standard](UI-UX-standard) · [Network/SSH](Network-and-SSH) · [Bluetooth](Bluetooth) · [Security/permissions](Security-and-permissions) · [Updates/signing](Updates-and-signing) · [Troubleshooting](Troubleshooting) · [Architecture](Architecture) · [Release validation](Release-and-validation) · [Contributing](Contributing)
 
-[Release packages and checksums](https://github.com/indipranisha/GhostKeys/releases/tag/v2.5.0) · [Repository documentation index](https://github.com/indipranisha/GhostKeys/blob/sender-linux/DOCUMENTATION.md)
+[Release packages and checksums](https://github.com/indipranisha/GhostKeys/releases/tag/v2.5.1) · [Repository documentation index](https://github.com/indipranisha/GhostKeys/blob/sender-linux/DOCUMENTATION.md)
 
 Created with ❤️ by [Prateek Dubey](http://prateekdubey.in).
 
-[Version 2.5.0 changes and verification limits](Release-2.5.0) · [Help and error codes](Help-and-error-codes)
+[Version 2.5.1 changes and verification limits](Release-2.5.1) · [Help and error codes](Help-and-error-codes)
