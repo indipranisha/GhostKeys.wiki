@@ -1,8 +1,10 @@
 # GhostKeys Receiver on iOS — complete instructions
 
+**iOS Sender and Receiver 2.5.1 are hardware-tested for the documented exact-text workflows** on an iPhone 16 Pro (11 December 2026). See [iOS hardware validation](iOS-Hardware-Validation) for evidence, transport boundaries, cleanup and remaining limitations. Development signing restrictions and expiry still apply.
+
 Branch: `receiver-ios` · Published application: **2.5.1** · Guide updated **10 December 2026**.
 
-[All ten builds](BUILD_GUIDE.md) · [Published downloads](https://github.com/indipranisha/GhostKeys/releases/tag/v2.5.1) · [Website](https://ghostkeys.prateekdubey.in) · [Wiki](https://github.com/indipranisha/GhostKeys/wiki)
+[All ten builds](https://github.com/indipranisha/GhostKeys/blob/receiver-ios/BUILD_GUIDE.md) · [Published downloads](https://github.com/indipranisha/GhostKeys/releases/tag/v2.5.1) · [Website](https://ghostkeys.prateekdubey.in) · [Wiki](https://github.com/indipranisha/GhostKeys/wiki)
 
 This guide describes the published build first. Candidate-only differences are clearly separated at the end. No GitHub installation token is required. Never share SSH passwords, Receiver tokens, QR images or private signing keys in an issue.
 
@@ -46,11 +48,11 @@ cd ghostkeys-receiver-ios
 open GhostKeysReceiver.xcodeproj
 ```
 
-Sign in to Xcode → Settings → Apple Accounts. For every app/extension target, select your own team under Signing & Capabilities and enable Automatic Signing. Select the connected phone and Build/Run. Receiver includes a keyboard extension that must also be signed. Use [simulator instructions](TEST_BUILD_INSTALL.md) for a simulator; the published Apple Silicon simulator archive is not a physical-device app.
+Sign in to Xcode → Settings → Apple Accounts. For every app/extension target, select your own team under Signing & Capabilities and enable Automatic Signing. Select the connected phone and Build/Run. Receiver includes a keyboard extension that must also be signed. Use [simulator instructions](https://github.com/indipranisha/GhostKeys/blob/receiver-ios/TEST_BUILD_INSTALL.md) for a simulator; the published Apple Silicon simulator archive is not a physical-device app.
 
 ### iOS signing expiry
 
-A free Personal Team profile lasts **seven days from issuance**, not from download or install. Rebuilding may reuse an older valid profile. Verify the embedded app **and extension** expiry after renewal; effective validity cannot exceed the earliest required profile/certificate. Paid development profiles also expire; unlimited development signing is unavailable. App Store distribution uses a different distribution process and is not supplied by these test IPAs. See [published signed-package details](SIGNED_INSTALL.md) and [Apple's limits](https://developer.apple.com/help/account/basics/about-your-developer-account).
+A free Personal Team profile lasts **seven days from issuance**, not from download or install. Rebuilding may reuse an older valid profile. Verify the embedded app **and extension** expiry after renewal; effective validity cannot exceed the earliest required profile/certificate. Paid development profiles also expire; unlimited development signing is unavailable. App Store distribution uses a different distribution process and is not supplied by these test IPAs. See [published signed-package details](https://github.com/indipranisha/GhostKeys/blob/receiver-ios/SIGNED_INSTALL.md) and [Apple's limits](https://developer.apple.com/help/account/basics/about-your-developer-account).
 
 GitHub cannot extend an Apple profile and iOS cannot silently install a GitHub update. Locally renewed IPAs are separate test artifacts unless explicitly published. Editing the profile's plist or the phone's date is not a renewal procedure.
 
@@ -65,7 +67,7 @@ The companion app's successful relay setup check is not proof that the keyboard 
 
 ### Required relay on your trusted Mac/Linux host
 
-Follow [TRANSPORT_SETUP.md](TRANSPORT_SETUP.md) before configuring the Sender. It documents a trusted HTTPS certificate/hostname, normal SSH access, two independent private tokens and restricted network binding.
+Follow [TRANSPORT_SETUP.md](https://github.com/indipranisha/GhostKeys/blob/receiver-ios/TRANSPORT_SETUP.md) before configuring the Sender. It documents a trusted HTTPS certificate/hostname, normal SSH access, two independent private tokens and restricted network binding.
 
 | Endpoint/credential | Used by |
 |---|---|
@@ -180,8 +182,8 @@ Preview/debug Android apps are separate test packages. The official 2.5.1 APKs u
 
 ## Candidate iOS Settings fix
 
-The unpublished test build fixes Help and Privacy closing immediately. Open Settings → Help and privacy. See [Settings regression checks](SETTINGS_UI_TESTING.md) for scope, repeatable tests and camera limitations. This is included in 2.5.1; see its release verification records.
+The unpublished test build fixes Help and Privacy closing immediately. Open Settings → Help and privacy. See [Settings regression checks](https://github.com/indipranisha/GhostKeys/blob/receiver-ios/SETTINGS_UI_TESTING.md) for scope, repeatable tests and camera limitations. This is included in 2.5.1; see its release verification records.
 
 ## Candidate icon and QR connection fix
 
-This unpublished iOS candidate includes compiled Home Screen icons and a high-resolution in-app logo. Sender QR import preserves its unsaved draft and existing password, ports and trusted host key. The scanned token is persisted exactly on Save. First-time SSH setup still requires the verified host public key; see [GK-HOSTKEY-1014](ERROR_CODES.md#gk-hostkey-1014--ios-ssh-trust). Missing login fields and malformed tokens now have separate diagnostics. These changes are included in 2.5.1.
+This unpublished iOS candidate includes compiled Home Screen icons and a high-resolution in-app logo. Sender QR import preserves its unsaved draft and existing password, ports and trusted host key. The scanned token is persisted exactly on Save. First-time SSH setup still requires the verified host public key; see [GK-HOSTKEY-1014](https://github.com/indipranisha/GhostKeys/blob/receiver-ios/ERROR_CODES.md#gk-hostkey-1014--ios-ssh-trust). Missing login fields and malformed tokens now have separate diagnostics. These changes are included in 2.5.1.

@@ -12,6 +12,7 @@
 - [Troubleshooting](Troubleshooting)
 - [Architecture](Architecture)
 - [Release-and-validation](Release-and-validation)
+- [iOS hardware validation](iOS-Hardware-Validation)
 - [Contributing](Contributing)
 
 ## Installation

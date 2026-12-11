@@ -32,3 +32,16 @@ QR v1 contains only IPv4, SSH username and receiver token. It contains no passwo
 USB-C/USB-B describe connectors, not HID capability. A normal laptop-to-laptop USB cable does not make this software a USB keyboard. No USB HID mode is shipped. See [known issues](https://github.com/indipranisha/GhostKeys/blob/sender-linux/KNOWN_ISSUES.md).
 
 Bluetooth metrics describe locally submitted HID reports, not receiver-confirmed target text. Network acknowledgements confirm receiver input operations, not that the target application saved its document.
+
+## iOS hardware-validation coverage
+
+Both installed iOS 2.5.1 apps are **hardware-tested within the following scope** on one iPhone 16 Pro reporting iOS 27.2.1:
+
+| Role | Exact received text | Tested path |
+| --- | --- | --- |
+| iOS Sender | Character: 116 characters; Batch size 128: 153 characters | Installed Sender GUI → pinned Mac SSH over the USB developer IP network → installed Mac Receiver → native macOS text field |
+| iOS Receiver | Character: 51 characters; Batch size 8: 27 additional / 78 cumulative | Installed Mac Sender engine → temporary restricted SSH fixture and relay → Wi-Fi HTTPS → actual iPhone keyboard preview |
+
+Receiver Batch pause/resume, mistake correction, random pauses and disarmed rejection passed. Expected/received text, byte counts and hashes are in [the validation report](iOS-Hardware-Validation). Temporary certificate trust, credentials, services and test helpers were removed, and the original Sender preferences restored.
+
+This is not certification of all controls, third-party target apps, iPhone/iPad models or iOS versions. Physical QR-camera capture, accessibility/font scaling, long background/reconnect/soak testing, resource/battery profiling and update/rollback acceptance were not covered. Active Stop and stale-session replay rejection were not newly exercised in this run; the Mac Sender GUI Start button was not used for the Receiver direction. There was no new Cloudflare benchmark. Development IPAs remain registered-device, expiring builds; the Receiver still requires a trusted HTTPS relay, its selected custom keyboard and Full Access. The USB developer IP path was network transport, not USB HID. Other platforms' test status is unchanged.

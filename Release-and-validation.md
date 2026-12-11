@@ -1,5 +1,7 @@
 # Release and validation
 
+**iOS Sender and Receiver 2.5.1 are hardware-tested for the documented exact-text workflows** on an iPhone 16 Pro (11 December 2026). See [iOS hardware validation](iOS-Hardware-Validation) for evidence, transport boundaries, cleanup and remaining limitations. Development signing restrictions and expiry still apply.
+
 Current coordinated release: **2.5.1**. [Release notes and download packages](https://github.com/indipranisha/GhostKeys/releases/tag/v2.5.1).
 
 The release includes SOURCE_COMMITS.json, CI_VERIFICATION.json, LOCAL_VERIFICATION.json, package/signing checks and SHA256SUMS.txt. These distinguish current native CI, local/simulator checks, reused unchanged-code results and older physical-device evidence. Never interpret a simulator build or artifact hash as full physical hardware certification.

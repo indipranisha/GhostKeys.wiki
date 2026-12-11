@@ -1,5 +1,7 @@
 # GhostKeys
 
+**iOS Sender and Receiver 2.5.1 are hardware-tested for the documented exact-text workflows** on an iPhone 16 Pro (11 December 2026). See [iOS hardware validation](iOS-Hardware-Validation) for evidence, transport boundaries, cleanup and remaining limitations. Development signing restrictions and expiry still apply.
+
 [Project website](https://ghostkeys.prateekdubey.in/) · [Video library](Video-Library)
 
 **Sent text remotely. Effortlessly!**

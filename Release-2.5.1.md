@@ -21,6 +21,10 @@ Desktop ZIPs and click installers are source/online setups with online dependenc
 
 iOS development-signed IPAs are restricted to registered devices, require Developer Mode/trust, and expire with their embedded provisioning profiles. They are not App Store distributions or permanent installs. iOS Receiver uses a trusted HTTPS relay and a keyboard with Full Access. Read the included signed-install guides and profile-expiry report.
 
+## Post-release iOS hardware validation — 11 December 2026
+
+**iOS Sender and Receiver 2.5.1 are hardware-tested for the documented exact-text workflows** on an iPhone 16 Pro (11 December 2026). See [iOS hardware validation](iOS-Hardware-Validation) for evidence, transport boundaries, cleanup and remaining limitations. Development signing restrictions and expiry still apply. No new binary, release tag or historical asset accompanies this documentation update.
+
 ## Validation and limits
 
 See EXECUTION_REPORT.md, CI_VERIFICATION.json, SOURCE_COMMITS.json and the package/security/signing verification records attached to this release. Native CI and local build results are distinguished from physical-device tests. Previously executed same-logic typing tests are historical evidence, not fresh tests of every OS/device combination. Fresh exhaustive physical-device, accessibility, resource/soak and Cloudflare performance certification is not claimed.
