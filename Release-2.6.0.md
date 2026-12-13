@@ -21,3 +21,5 @@ Created with ❤️ by [Prateek Dubey](http://prateekdubey.in).
 [Release downloads](https://github.com/indipranisha/GhostKeys/releases/tag/v2.6.0) · [CLI installation](CLI-Installation-and-Usage)
 
 [Full execution report](https://github.com/indipranisha/GhostKeys/releases/download/v2.6.0/EXECUTION_REPORT.md) · [CI verification](https://github.com/indipranisha/GhostKeys/releases/download/v2.6.0/CI_VERIFICATION.json) · [Checksums](https://github.com/indipranisha/GhostKeys/releases/download/v2.6.0/SHA256SUMS.txt)
+
+[Post-release verification receipt — immutable release](Release-2.6.0-Verification)

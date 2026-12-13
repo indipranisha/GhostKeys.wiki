@@ -11,3 +11,5 @@ The release includes SOURCE_COMMITS.json, CI_VERIFICATION.json, LOCAL_VERIFICATI
 Android APKs retain the original production certificate. iOS development-signed IPAs remain registered-device and expiring; publishing does not make them permanent or generally installable. Desktop packages are online/source installers; Mac setup PKGs are unsigned bootstrap packages. Follow the platform-specific guide and verify hashes.
 
 Version 2.6.0 adds CLI distributions and refreshes coordinated versions. Earlier iOS 2.5.1 physical results retain their date and scope; no new physical-device certification is implied. See the release execution report for fresh CI, package/signature verification, measured CLI tests and remaining limits.
+
+[Post-release verification receipt — immutable release](Release-2.6.0-Verification)
