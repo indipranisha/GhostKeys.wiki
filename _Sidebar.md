@@ -30,5 +30,7 @@
 
 - [Video library](Video-Library)
 
-- [GhostKeys 2.5.1](Release-2.5.1)
+- [GhostKeys 2.6.0](Release-2.6.0)
 - [Help and error codes](Help-and-error-codes)
+
+[Python CLI Sender and Receiver — Windows/macOS/Linux](CLI-Installation-and-Usage) · [2.6.0 release notes](Release-2.6.0)
